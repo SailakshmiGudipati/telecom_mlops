@@ -1,0 +1,87 @@
+{
+  "experiment_name": "telecom-churn-prediction",
+  "mlflow_tracking_uri": "sqlite:///C:/Users/user/.gemini/antigravity/scratch/telecom-churn-mlops/mlruns/mlflow.db",
+  "best_model_key": "logistic_regression",
+  "best_model_type": "LogisticRegression",
+  "best_run_id": "df85f1f767994c35bc5fd19bad8e1bc5",
+  "best_metrics": {
+    "accuracy": 0.7182,
+    "precision": 0.3415,
+    "recall": 0.7778,
+    "f1_score": 0.4746,
+    "roc_auc": 0.7868,
+    "confusion_matrix": [
+      [
+        65,
+        27
+      ],
+      [
+        4,
+        14
+      ]
+    ]
+  },
+  "models_compared": [
+    {
+      "run_id": "df85f1f767994c35bc5fd19bad8e1bc5",
+      "model_key": "logistic_regression",
+      "model_type": "LogisticRegression",
+      "params": {
+        "model_type": "LogisticRegression",
+        "C": 1.0,
+        "max_iter": 1000,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "model_file": "C:\\Users\\user\\.gemini\\antigravity\\scratch\\telecom-churn-mlops\\artifacts\\pipeline_work\\logistic_regression.joblib",
+      "accuracy": 0.7182,
+      "precision": 0.3415,
+      "recall": 0.7778,
+      "f1_score": 0.4746,
+      "roc_auc": 0.7868,
+      "confusion_matrix": [
+        [
+          65,
+          27
+        ],
+        [
+          4,
+          14
+        ]
+      ],
+      "confusion_matrix_plot": "C:\\Users\\user\\.gemini\\antigravity\\scratch\\telecom-churn-mlops\\artifacts\\plots\\confusion_matrix_logistic_regression.png"
+    },
+    {
+      "run_id": "69f2264e4860470ea1fc0c185c87dab7",
+      "model_key": "random_forest",
+      "model_type": "RandomForestClassifier",
+      "params": {
+        "model_type": "RandomForestClassifier",
+        "n_estimators": 200,
+        "max_depth": 6,
+        "min_samples_leaf": 3,
+        "class_weight": "balanced",
+        "random_state": 42
+      },
+      "model_file": "C:\\Users\\user\\.gemini\\antigravity\\scratch\\telecom-churn-mlops\\artifacts\\pipeline_work\\random_forest.joblib",
+      "accuracy": 0.7364,
+      "precision": 0.3514,
+      "recall": 0.7222,
+      "f1_score": 0.4727,
+      "roc_auc": 0.8182,
+      "confusion_matrix": [
+        [
+          68,
+          24
+        ],
+        [
+          5,
+          13
+        ]
+      ],
+      "confusion_matrix_plot": "C:\\Users\\user\\.gemini\\antigravity\\scratch\\telecom-churn-mlops\\artifacts\\plots\\confusion_matrix_random_forest.png"
+    }
+  ],
+  "total_mlflow_runs_recorded": 5,
+  "model_artifact_path": "C:\\Users\\user\\.gemini\\antigravity\\scratch\\telecom-churn-mlops\\models\\best_model.joblib"
+}
